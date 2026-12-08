@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#c9c9c7">
+    <meta name="description" content="An annotated essay on fugitivity, identity, and everyday resistance in eighteenth-century runaway advertisements.">
+    <title>Runaways in New York City — 1716–1788</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body data-reading-layer="narrative">
+    <main class="paper-stage">
+      <article class="research-sheet" id="top">
+        <header class="paper-heading">
+          <div class="paper-label"><span>Research</span><i aria-hidden="true"></i></div>
+          <div class="paper-title-block">
+            <h1 id="article-title">Runaways<br>In New York City</h1>
+            <p class="paper-subtitle">1716–1788 / multilayered essay</p>
+            <div class="title-rule" aria-hidden="true"></div>
+          </div>
+        </header>
+
+        <div id="article-content" aria-live="polite">
+          <p class="loading-state">Loading the research paper…</p>
+        </div>
+
+        <div id="evidence-panels" hidden>
+          <details class="paper-drawer" id="panel-corpus">
+            <summary><span class="insert-arrow" aria-hidden="true">→</span><span class="drawer-heading"><span class="drawer-title">The searchable corpus</span><span class="drawer-subtitle">668 notices · 1716–1788</span></span><span class="drawer-action" aria-hidden="true">open +</span></summary>
+            <div class="drawer-content">
+              <p class="panel-note">Search names, newspaper titles, or the original advertisement text. Filters include publication year and newspaper.</p>
+              <div class="filters">
+                <label class="search-field"><span class="visually-hidden">Search all fields</span><span aria-hidden="true">⌕</span><input id="corpus-search" type="search" placeholder="Search the notices…" autocomplete="off"></label>
+                <label><span class="visually-hidden">Filter by year</span><select id="year-filter"><option value="">All years</option></select></label>
+                <label><span class="visually-hidden">Filter by newspaper</span><select id="paper-filter"><option value="">All newspapers</option></select></label>
+              </div>
+              <div class="corpus-order-control" role="group" aria-label="Order advertisements">
+                <span>Order:</span>
+                <button type="button" class="paper-control" data-corpus-order="chronological" aria-pressed="true">Chronological</button>
+                <button type="button" class="paper-control" data-corpus-order="shuffle" aria-pressed="false">Shuffle</button>
+              </div>
+              <p class="result-count-line"><span id="result-count">668 notices</span><span id="page-status">Page 1</span></p>
+              <div class="notice-results" id="notice-results" aria-live="polite"></div>
+              <div class="pagination">
+                <button type="button" class="paper-control" id="previous-page">← Previous</button>
+                <button type="button" class="paper-control" id="next-page">Next →</button>
+              </div>
+            </div>
+          </details>
+
+          <details class="paper-drawer" id="panel-timeline">
+            <summary><span class="insert-arrow" aria-hidden="true">→</span><span class="drawer-heading"><span class="drawer-title">Dates in the record</span><span class="drawer-subtitle">A count of notices by year or month</span></span><span class="drawer-action" aria-hidden="true">open +</span></summary>
+            <div class="drawer-content">
+              <p class="panel-note">Counts reflect publication dates in the digitized corpus. Newspaper circulation and preservation also shape what survives.</p>
+              <div class="period-control" role="group" aria-label="Timeline grouping">
+                <button type="button" class="is-selected" data-period="year">By year</button>
+                <button type="button" data-period="month">By month</button>
+              </div>
+              <div class="chart-wrap" id="timeline-chart"></div>
+              <div class="timeline-detail" id="timeline-detail" aria-live="polite">
+                <strong>Explore the record</strong>
+                <span>Select a year to view notices, or an event marker to read its context.</span>
+              </div>
+              <p class="chart-caption" id="timeline-caption"></p>
+            </div>
+          </details>
+
+          <details class="paper-drawer" id="panel-descriptions">
+            <summary><span class="insert-arrow" aria-hidden="true">→</span><span class="drawer-heading"><span class="drawer-title">What the notices describe</span><span class="drawer-subtitle">Recorded fields across the corpus</span></span><span class="drawer-action" aria-hidden="true">open +</span></summary>
+            <div class="drawer-content">
+              <p class="panel-note">How often a field was recorded. Missing detail is not evidence that a person lacked that quality.</p>
+              <div class="chart-wrap" id="description-chart"></div>
+              <p class="chart-caption">Read this as a map of the source’s attention—not a measure of a person’s life.</p>
+            </div>
+          </details>
+        </div>
+
+        <footer class="paper-footer">
+          <span>RUNAWAYS IN NEW YORK CITY</span>
+          <span>RESEARCH NOTES · 1716–1788</span>
+          <a href="#top">return to beginning ↑</a>
+        </footer>
+      </article>
+    </main>
+    <aside class="layer-switcher" role="group" aria-label="Article layer">
+      <button type="button" data-layer-mode="narrative" aria-pressed="true">Narrative</button>
+      <button type="button" data-layer-mode="hermeneutics" aria-pressed="false">Hermeneutics</button>
+    </aside>
+  </body>
+</html>

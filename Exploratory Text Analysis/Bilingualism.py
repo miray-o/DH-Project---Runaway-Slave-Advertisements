@@ -2,6 +2,7 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 import Cleaning
+from pathlib import Path
 
 df = Cleaning.df
 
@@ -50,7 +51,11 @@ plt.ylabel('Count')
 plt.legend()
 plt.grid(True, alpha=0.3)
 plt.tight_layout()
+output_path = Path(__file__).resolve().parents[1] / 'figures' / 'bilingualism.png'
+output_path.parent.mkdir(parents=True, exist_ok=True)
+plt.savefig(output_path, dpi=120, bbox_inches='tight')
 plt.show()
+plt.close()
 
 # Visualize 100% stacked bar chart of dutch and english mentions by decade
 # Group ads by decade

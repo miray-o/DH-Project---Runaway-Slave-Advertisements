@@ -6,8 +6,10 @@ Based on "Pretends To Be Free" dataset from NY/NJ 18th century
 """
 
 import pandas as pd
+import matplotlib.pyplot as plt
 import re
 from collections import defaultdict
+from pathlib import Path
 import sys
 
 
@@ -237,6 +239,45 @@ def analyze_skills(csv_file):
     print(f"Total musical skills cases: {len(musical_cases)} ({len(musical_cases) / len(df) * 100:.1f}%)")
     print(
         f"Total multi-skilled cases: {sum(decade_multi_skilled.values())} ({sum(decade_multi_skilled.values()) / len(df) * 100:.1f}%)")
+
+    skill_labels = ['Musical', 'Mechanical', 'Literacy', 'Multiskilled']
+    skill_counts = [
+        len(musical_cases),
+        len(mechanical_cases),
+        len(literacy_cases),
+        sum(decade_multi_skilled.values())
+    ]
+    skill_percentages = [count / len(df) * 100 for count in skill_counts]
+    figure, axis = plt.subplots(figsize=(12, 6))
+    bars = axis.barh(
+        skill_labels,
+        skill_percentages,
+        color=['#4285df', '#e16464', '#5cb85c', '#ec963b']
+    )
+    axis.invert_yaxis()
+    axis.set_title('Skills Mentioned in Runaway Advertisements')
+    axis.set_xlabel(f'% of all runaway advertisements (N={len(df)})')
+    axis.set_xlim(0, 10)
+    for bar, count, percentage in zip(bars, skill_counts, skill_percentages):
+        axis.text(
+            bar.get_width() + 0.1,
+            bar.get_y() + bar.get_height() / 2,
+            f'{percentage:.1f}% (n={count})',
+            va='center'
+        )
+    figure.text(
+        0.05,
+        0.02,
+        'Categories are not mutually exclusive; bars do not sum to 100%.',
+        fontsize=9,
+        style='italic'
+    )
+    figure.tight_layout(rect=(0, 0.05, 1, 1))
+    output_path = Path(__file__).resolve().parents[1] / 'figures' / 'skills.png'
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    figure.savefig(output_path, dpi=120, bbox_inches='tight')
+    plt.close(figure)
+    print(f"\nSkills distribution plot saved to {output_path}")
 
     # Print decade breakdown
     print("\n\nTABLE 1: SKILLS BY DECADE (PERCENTAGES)")

@@ -73,6 +73,18 @@ for x in TEST_DATA:
   ent += [i[-1] for i in x[1]['entities']]
 sample_sizes = Counter(ent)
 print(sample_sizes)
+
+from pathlib import Path
+
+# Save the trained model to a directory
+output_dir = Path("/Users/mirayozmutlu/Documents/GitHub/DH-Project---Runaway-Slave-Advertisements/NER")  # Replace with your desired path
+nlp.to_disk(output_dir)
+print(f"Model saved to {output_dir}")
+
+
+
+
+
 import matplotlib.pyplot as plt
 import numpy as np
 

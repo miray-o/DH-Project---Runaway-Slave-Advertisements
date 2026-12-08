@@ -4,6 +4,7 @@ import re
 import nltk
 from nltk.corpus import stopwords
 import matplotlib.pyplot as plt
+from pathlib import Path
 
 # Load the dataset
 df = pd.read_csv('/Users/mirayozmutlu/Documents/GitHub/DH-Project---Runaway-Slave-Advertisements/_Pretends To Be Free_ - Runaway Slave Ads - Sheet1 (1).csv')
@@ -192,10 +193,14 @@ for gender, group in df.groupby('gendered_language'):
     corpora_by_gender[gender] = " ".join([" ".join(tokens) for tokens in group['tokens'].dropna()])
 
 # Generate and display word clouds for each gender
+output_dir = Path(__file__).resolve().parents[1] / "figures" / "word_clouds"
+output_dir.mkdir(parents=True, exist_ok=True)
 for gender, text in corpora_by_gender.items():
     wordcloud = WordCloud(width=800, height=400, background_color='white').generate(text)
-    plt.figure(figsize=(10, 5))
-    plt.imshow(wordcloud, interpolation='bilinear')
-    plt.axis('off')
-    plt.title(f"Word Cloud for {gender}")
+    figure, axis = plt.subplots(figsize=(10, 5))
+    axis.imshow(wordcloud, interpolation='bilinear')
+    axis.axis('off')
+    axis.set_title(f"Word Cloud for {gender}")
+    figure.savefig(output_dir / f"gender_{gender.replace(' ', '_')}.png", bbox_inches="tight")
     plt.show()
+    plt.close(figure)

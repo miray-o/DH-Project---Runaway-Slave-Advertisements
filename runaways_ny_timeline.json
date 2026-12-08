@@ -1,0 +1,355 @@
+{
+  "project": "Runaways in New York City (1716–1788)",
+  "corpus_metadata": {
+    "total_advertisements": 669,
+    "date_range": "1716-1788",
+    "primary_spikes": [
+      {
+        "id": "early-1760s-spike",
+        "label": "Early 1760s Spike",
+        "years": "1760-1765",
+        "drivers": [
+          "Seven Years' War disruption",
+          "Newspaper expansion (11 to 20 unique papers)",
+          "Smallpox outbreaks (23 ads)"
+        ]
+      },
+      {
+        "id": "post-1780-spike",
+        "label": "Post-1780 Spike",
+        "years": "1780-1788",
+        "drivers": [
+          "Neighboring gradual abolition acts (PA, MA, CT)",
+          "Revolutionary War proclamations & evacuation",
+          "NJ Supreme Court manumission petitions"
+        ]
+      }
+    ]
+  },
+  "title": {
+    "text": {
+      "headline": "Historical Context & Regional Abolition Timeline (1712–1788)",
+      "text": "Legal crackdowns, wartime disruptions, and neighboring emancipation waves contextualizing runaway slave advertisements in New York and New Jersey."
+    }
+  },
+  "events": [
+    {
+      "start_date": {
+        "year": 1712
+      },
+      "display_date": "1712",
+      "text": {
+        "headline": "New York Slave Revolt & First Comprehensive Slave Codes",
+        "text": "Following an uprising in Manhattan that killed nine white residents, colonial authorities executed 21 enslaved people and passed severe slave codes. These laws banned gatherings of more than three enslaved people and placed steep financial barriers on manumission (requiring enslavers to pay a £200 bond plus an annual £20 stipend), making legal freedom nearly impossible and flight a primary alternative."
+      },
+      "group": "Phase 1: Colonial Foundations & Crackdowns (1712–1741)",
+      "corpus_spike_link": "Baseline / Pre-Corpus Context",
+      "tags": [
+        "Legal Crackdown",
+        "Manumission Barrier",
+        "NYC",
+        "Baseline Context"
+      ]
+    },
+    {
+      "start_date": {
+        "year": 1716
+      },
+      "display_date": "1716",
+      "text": {
+        "headline": "Earliest Advertisements in the Project Corpus",
+        "text": "The starting point of the 669-advertisement dataset (1716–1788), reflecting the rise of colonial print culture (The American Weekly Mercury and later The New-York Gazette) as an inter-colonial surveillance network to track fugitives."
+      },
+      "group": "Phase 1: Colonial Foundations & Crackdowns (1712–1741)",
+      "corpus_spike_link": "Corpus Start (1716–1788)",
+      "tags": [
+        "Corpus Milestone",
+        "Print Culture",
+        "Surveillance",
+        "Corpus Start"
+      ]
+    },
+    {
+      "start_date": {
+        "year": 1730
+      },
+      "display_date": "1730",
+      "text": {
+        "headline": "Tightening of New York’s Slave Laws",
+        "text": "The New York General Assembly consolidated and enacted harsher versions of earlier slave codes, penalizing anyone who traded with, harbored, or transported enslaved people across ferries—a crucial detail given Manhattan's island geography."
+      },
+      "group": "Phase 1: Colonial Foundations & Crackdowns (1712–1741)",
+      "corpus_spike_link": "Baseline / Pre-Spike Period",
+      "tags": [
+        "Legal Crackdown",
+        "Mobility Restriction",
+        "NYC",
+        "Baseline Context"
+      ]
+    },
+    {
+      "start_date": {
+        "year": 1741
+      },
+      "display_date": "1741",
+      "text": {
+        "headline": "The New York 'Conspiracy' Trials",
+        "text": "Amidst wartime paranoia and a series of mysterious fires in Manhattan, authorities accused enslaved Africans and poor white allies of plotting a revolt. Over 150 enslaved people were arrested; 30 Black men were burned at the stake or hanged, and 70 were deported, intensifying the climate of fear and surveillance in the city."
+      },
+      "group": "Phase 1: Colonial Foundations & Crackdowns (1712–1741)",
+      "corpus_spike_link": "Baseline / Pre-Spike Period",
+      "tags": [
+        "Legal Crackdown",
+        "Surveillance",
+        "NYC",
+        "Baseline Context"
+      ]
+    },
+    {
+      "start_date": {
+        "year": 1754
+      },
+      "display_date": "1754–1763",
+      "text": {
+        "headline": "The Seven Years’ War (French and Indian War)",
+        "text": "The mobilization of troops, disruption of colonial authority, and movement of military supply chains across New York, New Jersey, and Pennsylvania created unprecedented cover for fugitives to travel undetected or pass as free laborers or camp followers."
+      },
+      "group": "Phase 2: Wartime Disruption & The 1760s Spike (1754–1774)",
+      "corpus_spike_link": "Early 1760s Spike",
+      "tags": [
+        "1760s Spike",
+        "Wartime Disruption",
+        "Cross-Border Mobility",
+        "NY/NJ/PA"
+      ],
+      "end_date": {
+        "year": 1763
+      }
+    },
+    {
+      "start_date": {
+        "year": 1760
+      },
+      "display_date": "1760s",
+      "text": {
+        "headline": "Smallpox Outbreaks & Newspaper Expansion",
+        "text": "Unique newspapers publishing runaway ads in the corpus nearly doubled (from 11 to 20). Simultaneously, smallpox outbreaks in port cities created both medical crises and opportunities—23 advertisements from this decade note smallpox scars as identifiers, while quarantine disruptions aided escapes."
+      },
+      "group": "Phase 2: Wartime Disruption & The 1760s Spike (1754–1774)",
+      "corpus_spike_link": "Early 1760s Spike",
+      "tags": [
+        "1760s Spike",
+        "Print Culture",
+        "Smallpox",
+        "Corpus Milestone"
+      ],
+      "end_date": {
+        "year": 1769
+      }
+    },
+    {
+      "start_date": {
+        "year": 1772
+      },
+      "display_date": "1772",
+      "text": {
+        "headline": "Somerset v. Stewart (Great Britain)",
+        "text": "Ruled in London, this landmark decision declaring chattel slavery unsupported by English common law was widely publicized in colonial American newspapers. It fueled legal consciousness among enslaved people in port cities like New York, encouraging some to seek passage on Atlantic vessels."
+      },
+      "group": "Phase 2: Wartime Disruption & The 1760s Spike (1754–1774)",
+      "corpus_spike_link": "Pre-Revolutionary Legal Consciousness",
+      "tags": [
+        "Legal Precedent",
+        "Maritime Escape",
+        "Atlantic World"
+      ]
+    },
+    {
+      "start_date": {
+        "year": 1775
+      },
+      "display_date": "1775",
+      "text": {
+        "headline": "Lord Dunmore’s Proclamation",
+        "text": "Virginia’s royal governor promised freedom to enslaved people of Patriot masters who joined British forces. Though issued in Virginia, the news spread rapidly north, inspiring enslaved people across New York and New Jersey to view British lines as a sanctuary."
+      },
+      "group": "Phase 3: The Revolutionary Era & Flight to British Lines (1775–1783)",
+      "corpus_spike_link": "Revolutionary War / Pre-1780s Transition",
+      "tags": [
+        "Revolutionary War",
+        "British Lines",
+        "Proclamation"
+      ]
+    },
+    {
+      "start_date": {
+        "year": 1776
+      },
+      "display_date": "1776",
+      "text": {
+        "headline": "British Occupation of New York City",
+        "text": "When British forces captured Manhattan, the city became a magnet for thousands of self-liberated people from New York, New Jersey, and surrounding colonies seeking freedom behind British lines."
+      },
+      "group": "Phase 3: The Revolutionary Era & Flight to British Lines (1775–1783)",
+      "corpus_spike_link": "Revolutionary War / Pre-1780s Transition",
+      "tags": [
+        "Revolutionary War",
+        "British Lines",
+        "NYC",
+        "Sanctuary"
+      ]
+    },
+    {
+      "start_date": {
+        "year": 1779
+      },
+      "display_date": "1779",
+      "text": {
+        "headline": "The Philipsburg Proclamation",
+        "text": "Issued in Westchester County, NY, by British Commander-in-Chief Sir Henry Clinton, this decree formally extended the promise of freedom and protection to all enslaved people belonging to Patriot rebels who fled to British lines, regardless of whether they bore arms."
+      },
+      "group": "Phase 3: The Revolutionary Era & Flight to British Lines (1775–1783)",
+      "corpus_spike_link": "Post-1780 Spike",
+      "tags": [
+        "Post-1780 Spike",
+        "Revolutionary War",
+        "British Lines",
+        "NY"
+      ]
+    },
+    {
+      "start_date": {
+        "year": 1780
+      },
+      "display_date": "1780",
+      "text": {
+        "headline": "Pennsylvania’s Gradual Abolition Act",
+        "text": "The first legislative abolition act in the United States. While it only freed future children of enslaved mothers at age 28, it established Pennsylvania as a neighboring 'free-soil' jurisdiction, creating a clear geographic target for New York and New Jersey runaways."
+      },
+      "group": "Phase 4: Neighboring Emancipation & The Post-1780 Spike (1780–1788)",
+      "corpus_spike_link": "Post-1780 Spike",
+      "tags": [
+        "Post-1780 Spike",
+        "Neighboring Abolition",
+        "Pennsylvania",
+        "Free Soil"
+      ]
+    },
+    {
+      "start_date": {
+        "year": 1780
+      },
+      "display_date": "1780–1784",
+      "text": {
+        "headline": "Emancipation in New England (Massachusetts & Connecticut)",
+        "text": "Massachusetts effectively abolished slavery immediately through judicial rulings (Walker and Mum Bett cases, 1781–1783) under its 1780 Constitution, while Connecticut passed a Gradual Abolition Act in 1784. New York was now bordered by states actively dismantling slavery to its north, east, and southwest."
+      },
+      "group": "Phase 4: Neighboring Emancipation & The Post-1780 Spike (1780–1788)",
+      "corpus_spike_link": "Post-1780 Spike",
+      "tags": [
+        "Post-1780 Spike",
+        "Neighboring Abolition",
+        "Massachusetts",
+        "Connecticut"
+      ],
+      "end_date": {
+        "year": 1784
+      }
+    },
+    {
+      "start_date": {
+        "year": 1783
+      },
+      "display_date": "1783",
+      "text": {
+        "headline": "Evacuation of New York & The Book of Negroes",
+        "text": "At the war's end, British forces evacuated roughly 3,000 Black Loyalists from New York to Nova Scotia, London, and the Caribbean, recording their names, former enslavers, and self-described histories in The Book of Negroes—a rare counter-archive of self-liberation."
+      },
+      "group": "Phase 3: The Revolutionary Era & Flight to British Lines (1775–1783)",
+      "corpus_spike_link": "Post-1780 Spike",
+      "tags": [
+        "Post-1780 Spike",
+        "Revolutionary War",
+        "Counter-Archive",
+        "NYC"
+      ]
+    },
+    {
+      "start_date": {
+        "year": 1785
+      },
+      "display_date": "1785",
+      "text": {
+        "headline": "Founding of the New York Manumission Society & Shift in Surveillance",
+        "text": "Led by John Jay and Alexander Hamilton, the society lobbied for abolition and fought against the kidnapping of free Black New Yorkers. Around 1785, public newspaper runaway ads began declining as abolitionist pressure mounted, shifting pursuit to private search warrants and localized networks."
+      },
+      "group": "Phase 4: Neighboring Emancipation & The Post-1780 Spike (1780–1788)",
+      "corpus_spike_link": "Post-1780 Spike / Post-1785 Ad Decline",
+      "tags": [
+        "Post-1780 Spike",
+        "Abolitionist Movement",
+        "Surveillance Shift",
+        "NYC"
+      ]
+    },
+    {
+      "start_date": {
+        "year": 1785
+      },
+      "display_date": "1785 & 1788",
+      "text": {
+        "headline": "New York’s Manumission Reforms",
+        "text": "New York eliminated the prohibitive £200 bond requirement for enslavers wishing to free young, healthy enslaved people (1785) and banned the import/export of enslaved people for sale (1788), while stopping short of passing gradual abolition."
+      },
+      "group": "Phase 4: Neighboring Emancipation & The Post-1780 Spike (1780–1788)",
+      "corpus_spike_link": "Post-1780 Spike",
+      "tags": [
+        "Post-1780 Spike",
+        "Manumission Reform",
+        "NY"
+      ],
+      "end_date": {
+        "year": 1788
+      }
+    },
+    {
+      "start_date": {
+        "year": 1780
+      },
+      "display_date": "1780s",
+      "text": {
+        "headline": "New Jersey Supreme Court Manumission Cases",
+        "text": "New Jersey did not pass gradual abolition until 1804, making it a fierce legal battleground. Throughout the 1780s, enslaved people ran away or petitioned the New Jersey Supreme Court (documented by the NJ Society for Promoting the Abolition of Slavery) to claim freedom based on technicalities, Revolutionary service, or prior promises of manumission."
+      },
+      "group": "Phase 4: Neighboring Emancipation & The Post-1780 Spike (1780–1788)",
+      "corpus_spike_link": "Post-1780 Spike",
+      "tags": [
+        "Post-1780 Spike",
+        "Legal Resistance",
+        "New Jersey",
+        "Manumission Cases"
+      ],
+      "end_date": {
+        "year": 1789
+      }
+    },
+    {
+      "start_date": {
+        "year": 1788
+      },
+      "display_date": "1788",
+      "text": {
+        "headline": "End of Project Corpus & U.S. Constitution Ratification",
+        "text": "The 669-advertisement dataset concludes in 1788, the same year the U.S. Constitution was ratified with the Fugitive Slave Clause (Article IV, Section 2)—codifying at the federal level the exact system of cross-border surveillance and recapture documented in the newspaper archive."
+      },
+      "group": "Phase 4: Neighboring Emancipation & The Post-1780 Spike (1780–1788)",
+      "corpus_spike_link": "Corpus End (1788)",
+      "tags": [
+        "Corpus Milestone",
+        "Federal Law",
+        "Fugitive Slave Clause",
+        "Corpus End"
+      ]
+    }
+  ]
+}
